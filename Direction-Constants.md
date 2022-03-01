@@ -16,5 +16,5 @@ equal to Vector2D(1f,-1f).Normalize()
 equal to Vector2D(-1f,1f).Normalize()
 ## const static Vector2D downLeft;
 equal to Vector2D(-1f,-1f).Normalize()
-## const Vector2D Vector2D::zero;
+## const static Vector2D zero;
 equal to Vector2D(0f,0f)
