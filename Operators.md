@@ -1,4 +1,6 @@
 # Operators
+## -Vector2D
+returns Vector2D with variables with signs inverted;
 ## Vector2D - Vector2D
 returns subtraction of the two vectors
 ## Vector2D + Vector2D
